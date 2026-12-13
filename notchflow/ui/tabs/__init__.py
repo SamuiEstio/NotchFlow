@@ -1,0 +1,1 @@
+"""Expanded Notch view tabs."""
